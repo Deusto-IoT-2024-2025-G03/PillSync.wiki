@@ -56,3 +56,7 @@ pip install -r requirements.txt
 ```shell
 python3 main.py
 ```
+
+## Creating events
+
+If you do not want to mess with the database, you can create events by adding them to an event.json file in the app folder.
