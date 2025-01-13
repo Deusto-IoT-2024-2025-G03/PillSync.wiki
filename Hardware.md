@@ -41,4 +41,9 @@ This project makes use of components from the [Grove Base Kit for Raspberry Pi](
 - Servo
 
 ![image](https://github.com/user-attachments/assets/1da91ee6-e81f-4232-98a8-b50d2e538d78)
+
+### Layout
+
+The aforementioned modules need to be connected to the Base Hat like the following schematics show:
+
 ![image](https://github.com/user-attachments/assets/2947f903-0fba-40c5-af8c-9db423cc0c2d)
