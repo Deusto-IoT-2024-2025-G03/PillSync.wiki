@@ -47,3 +47,7 @@ This project makes use of components from the [Grove Base Kit for Raspberry Pi](
 The aforementioned modules need to be connected to the Base Hat like the following schematics show:
 
 ![image](https://github.com/user-attachments/assets/2947f903-0fba-40c5-af8c-9db423cc0c2d)
+
+### Other Requirements
+
+- Internet connection: you need an internet connection in order for the application to be able to receive events, make logs and create new events.
