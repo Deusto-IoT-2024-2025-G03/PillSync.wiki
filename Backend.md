@@ -1,0 +1,1 @@
+Events and stats are retrieved, updated and stored using a NestJS-based API () 
