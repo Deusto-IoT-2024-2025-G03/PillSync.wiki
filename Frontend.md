@@ -26,6 +26,8 @@ It is structured as a package named "pillsync", which mainly contains the progra
 
 ## How to run
 
+- Create a .env file which contains a variable called "API_URL" containing the whereabouts of the API (its URL, duh). 
+
 ### As a service
 
 - Enable the *pillsync.service* *systemd* unit and PIllSync *should* run on TTY2 at startup.
