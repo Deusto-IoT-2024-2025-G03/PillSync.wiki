@@ -51,3 +51,9 @@ The aforementioned modules need to be connected to the Base Hat like the followi
 ### Other Requirements
 
 - Internet connection: you need an internet connection in order for the application to be able to receive events, make logs and create new events.
+
+---
+
+## Backend
+
+You need a computer that can run Docker containers (optionally), is connected to the internet and can run MongoDB, NestJS and Redis instances.
